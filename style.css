@@ -1,0 +1,25 @@
+body {
+    font-family: 'Cairo', sans-serif;
+    padding-top: 56px;
+    scroll-behavior: smooth;
+}
+
+.hero-img {
+    height: 75vh;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.menu-img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+}
